@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR3f0064/v1
+canonical_location: https://kanripo.org/bkk/KR3f0064/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 漏刻經一卷
+  identifiers:
+    krp: KR3f0064
+  tags:
+    kr-categories: KR3f
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3f0064.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3f0064_001.yaml, hash: 'sha256:4458435f5d61e15873a01aaba0f17159f7f01412357995909de00da099ce3815'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3f0064_001.markers.yaml, hash: 'sha256:6596c1d7a49d4488d268805fa5c6f88ae29941c2e2dd9c3e2a07a8ce941b05ac'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3f0064_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1040
+  label: 漏刻經
+  type: section
+  level: 1
+hash: sha256:0e9a3c3f8d564056a25b20f30d72a160474726cde920970e28747a3eb81b9f4d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
