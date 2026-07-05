@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3f0064_001.yaml, hash: 'sha256:4458435f5d61e15873a01aaba0f17159f7f01412357995909de00da099ce3815'}
+  - {seq: 1, filename: KR3f0064_001.yaml, hash: 'sha256:b0bbc5a753ebf855ab62e721afac7e504e7a41100c52d0f74187b4f7af9f93d0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3f0064_001.markers.yaml, hash: 'sha256:6596c1d7a49d4488d268805fa5c6f88ae29941c2e2dd9c3e2a07a8ce941b05ac'}
+  - {seq: 1, role: markers, filename: assets/KR3f0064_001.markers.yaml, hash: 'sha256:a7905f86fde76ee5d995d036a5c4c1cb47d5bff8d8d5458a9f677788c783afe6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 漏刻經
   type: section
   level: 1
-hash: sha256:0e9a3c3f8d564056a25b20f30d72a160474726cde920970e28747a3eb81b9f4d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cf735106b64ac5d2146bf81eb60c1d6fb6c4739ea8cbda7d0b3345239976b7ec
