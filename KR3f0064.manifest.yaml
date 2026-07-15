@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3f0064/v1
 canonical_location: https://kanripo.org/bkk/KR3f0064/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 漏刻經一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3f0064_001.yaml, hash: 'sha256:b0bbc5a753ebf855ab62e721afac7e504e7a41100c52d0f74187b4f7af9f93d0'}
+  - {seq: 1, filename: KR3f0064_001.yaml, hash: 'sha256:63b105191947f6fd964b71b875946a35de79ac915720887f840ae7a19aeed1b7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3f0064_001.markers.yaml, hash: 'sha256:a7905f86fde76ee5d995d036a5c4c1cb47d5bff8d8d5458a9f677788c783afe6'}
+  - {seq: 1, role: markers, filename: assets/KR3f0064_001.markers.yaml, hash: 'sha256:ef1e426f1c93089eecbebec01ab3cc4f3fe8d3db5dad60003fa411dc8f1d5e4b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 漏刻經
   type: section
   level: 1
-hash: sha256:cf735106b64ac5d2146bf81eb60c1d6fb6c4739ea8cbda7d0b3345239976b7ec
+hash: sha256:bf62a94e463b14d7008a9c0b2acffe5d6443559a53dcac44aed7a66e269d6aa3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
